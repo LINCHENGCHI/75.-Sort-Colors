@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\obj\Debug\net8.0\75. Sort Colors.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\obj\Debug\net8.0\75. Sort Colors.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\obj\Debug\net8.0\75. Sort Colors.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\obj\Debug\net8.0\75. Sort Colors.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\bin\Debug\net8.0\75. Sort Colors.exe
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\bin\Debug\net8.0\75. Sort Colors.deps.json
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\bin\Debug\net8.0\75. Sort Colors.runtimeconfig.json
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\bin\Debug\net8.0\75. Sort Colors.dll
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\bin\Debug\net8.0\75. Sort Colors.pdb
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\obj\Debug\net8.0\75. Sort Colors.dll
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\obj\Debug\net8.0\refint\75. Sort Colors.dll
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\obj\Debug\net8.0\75. Sort Colors.pdb
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\obj\Debug\net8.0\75. Sort Colors.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\75. Sort Colors\75. Sort Colors\obj\Debug\net8.0\ref\75. Sort Colors.dll
